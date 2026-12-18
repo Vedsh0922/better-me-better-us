@@ -1,0 +1,6 @@
+.dock a {font-size:clamp(.625rem,2.75vw,.78rem);padding:6px 0;flex-direction:column;gap:4px;justify-content:center;text-align:center;letter-spacing:-.02em}
+.dock a[aria-current] svg {animation:enter .3s ease-out}
+@media(max-width:640px){
+  dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:28px 28px 0 0;padding-bottom:calc(1.6rem + env(safe-area-inset-bottom))}
+  .dock{box-shadow:0 -5px 25px #4e334408}
+}

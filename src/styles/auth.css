@@ -1,0 +1,29 @@
+.entry {min-height:100dvh;display:grid;place-items:center;padding:4vh 4vw;background:radial-gradient(ellipse at 10% 15%,#fbe5ec,transparent 55%),radial-gradient(ellipse at 95% 90%,#eee6f5,transparent 55%)}
+.book {display:grid;grid-template-columns:1fr 1fr;width:min(100%,1090px);min-height:690px;box-shadow:0 30px 100px #6933451c,0 3px 12px #77314409;overflow:hidden;border-radius:38px;background:#fffdfb;border:1px solid #fff;animation:enter .65s ease-out}
+.cover {background:#f5dbe1 url('/dusk.svg') center bottom/cover no-repeat;text-align:center;position:relative;display:flex;align-items:center;flex-direction:column;padding:9% 0;color:#592f44}
+.cover .row {font-size:1.4rem}
+.motto {margin-top:9%;font:460 clamp(2rem,3.2vw,3rem)/1.08 var(--font-serif);letter-spacing:-.052em}
+.motto em {color:#a3415d}
+.cover .script {margin-top:auto;color:#fff0e7}
+.cover i {position:absolute;width:6px;height:6px;border-radius:50%;background:#fff6d4;box-shadow:0 0 12px #fff;bottom:18%;animation:float 7s ease-in-out infinite;opacity:0}
+@keyframes float{30%,70%{opacity:.9}100%{transform:translate(15px,-215px)}}
+.paper {padding:3rem clamp(2rem,5vw,5rem);display:flex;align-items:center}
+.tabs {display:flex;background:#f6efee;padding:5px;gap:4px;border-radius:17px}
+.tabs button {position:relative;flex:1;min-height:42px;color:var(--color-soft);font-size:.93rem}
+.tabs button[aria-pressed=true]{color:var(--color-berry)}
+.tabs span {position:absolute;inset:0;background:white;border-radius:13px;box-shadow:0 2px 6px #71263714}
+.field {display:block;position:relative}
+.field>svg,.field button {position:absolute;top:50%;transform:translateY(-50%);color:#957c86}
+.field>svg {left:16px;width:19px}.field button {right:4px}
+.field input:not([type=checkbox]) {padding-inline:46px;height:53px}
+@media(max-width:760px){
+ .entry {display:block;padding:0;background:#fffdfb}
+ .book {display:block;border-radius:0;border:0;box-shadow:none;min-height:100dvh}
+ .cover {height:clamp(200px,31svh,290px);background-size:100% auto;background-position:center 83%;padding:calc(env(safe-area-inset-top) + 22px) 0 0}
+ .cover:before {content:'';position:absolute;inset:0;background:linear-gradient(#f9e0db 0%,transparent 60%)}
+ .cover .row {position:relative;font-size:1.25rem}
+ .motto,.cover .script {display:none}
+ .paper {position:relative;background:#fffdfb;margin-top:-28px;border-radius:30px 30px 0 0;padding:24px clamp(20px,6vw,44px) 30px}
+ .tabs {margin-bottom:22px}.paper form {gap:14px}
+}
+@media(min-width:490px) and (max-width:760px){.cover{background-position:center 78%}}
